@@ -1,0 +1,6 @@
+{
+  "name": "freefall-win-orchestrator",
+  "version": "0.2.18",
+  "private": true,
+  "type": "module"
+}
